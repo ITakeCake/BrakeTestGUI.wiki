@@ -8,3 +8,4 @@ Deep-dive documentation for the mod. Start with the [README](https://github.com/
 - [Brake Input](Brake-Input) — why the auto driver's brake pedal is not equivalent to a keyboard press
 - [Architecture](Architecture) — file layout, invariants, Lua editing traps
 - [Developing](Developing) — reload keys, the standalone HUD test harness
+- [External Control](External-Control) — the file based command channel for driving the mod from a script
